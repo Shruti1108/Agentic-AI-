@@ -1,0 +1,19 @@
+NLP Concepts
+
+1.  Tokenization - Breaking down raw text into smaller, processable units called tokens.
+A token might be a whole word ("cat"), part of a word ("-ing"), punctuation (","), or even a single character.
+
+What it does: Transforms raw text strings into lists of integer IDs (e.g., "Hello" $\rightarrow$ [101, 2054, 2078]). 
+The vocabulary dictionary maps these tokens to their unique numerical ID.
+
+Why it's necessary: Computers only understand numbers and matrices. 
+You cannot run math on the letter 'A', but you can run matrix multiplication on the number 4
+
+2. Embeddings (The Meaning Layer) - Concept: An embedding is the crucial step that converts a simple ID (2054) into a dense vector of floating-point numbers (e.g., $[0.12, -0.88, 0.55, ..., 0.31]$). 
+This vector exists in a high-dimensional mathematical space.
+
+The Core Idea: The distance and angle between these vectors determine the semantic relationship between words.
+Words with similar meanings (like "king" and "queen") will have embedding vectors that are mathematically closer together in this vector space than unrelated words
+
+
+
