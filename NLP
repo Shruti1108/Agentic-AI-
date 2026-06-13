@@ -15,5 +15,15 @@ This vector exists in a high-dimensional mathematical space.
 The Core Idea: The distance and angle between these vectors determine the semantic relationship between words.
 Words with similar meanings (like "king" and "queen") will have embedding vectors that are mathematically closer together in this vector space than unrelated words
 
+3. Context window - How much text (in tokens) the model can "see" at once
+
+4. Fine-tuning - Further training on a smaller, task-specific dataset
+
+5. Decoding/Sampling - How the model picks the next word from probabilities (greedy, top-k, temperature)
+
+6. Prompt - The input instruction/text given to the model
+
+7. HallucinationWhen the model generates plausible-sounding but factually wrong info
+
 
 
